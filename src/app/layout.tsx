@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     locale: "en_CA",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: site.title,
     description: site.description,
   },

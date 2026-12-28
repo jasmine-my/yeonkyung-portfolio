@@ -16,7 +16,7 @@ export const hero = {
   role: "Frontend Developer",
   stack: "React, TypeScript, Next.js",
   pitch:
-    "I build subscription and payment experiences end to end, and I work comfortably with the non-dev teams who rely on them.",
+    "I take products from first commit to launch, with a focus on payments, subscription billing, internal tools and analytics.",
 };
 
 export const contact = {
@@ -31,7 +31,8 @@ export const contact = {
 export const about = {
   paragraphs: [
     "I have been working in frontend since 2021, after switching careers from merchandising (MD) in retail food and beverage.",
-    // TODO: optionally add 1-2 sentences about what you are looking for in Vancouver (role type, team size, work authorization).
+    "I have 5 years of experience taking products from zero to launch, including payments, subscription billing, internal tools and analytics.",
+    "I will be available in Vancouver from May 2027 on an IEC open work permit, with no visa sponsorship needed.",
   ],
   strengths: [
     {
@@ -63,38 +64,36 @@ export const projects: Project[] = [
   {
     title: "Welaaa Story Web",
     summary:
-      "A consumer web app for the Welaaa audiobook and e-book platform, built from scratch, with one-time payments integrated end to end.",
-    stack: ["React", "TypeScript", "Next.js"], // TODO: confirm the actual stack
+      "A consumer web app for the Welaaa audiobook and e-book platform. I led the frontend from the first commit to launch in 5 months.",
+    stack: ["Next.js 16", "React 19", "TypeScript", "Docker", "GitHub Actions", "AWS", "Sentry"],
     details: [
-      "Built from scratch.",
-      "Integrated one-time payments end to end.",
-      "TODO: add result metric (e.g. conversion, load time, users).",
-      "TODO: team size and your exact responsibilities.",
-      "TODO: payment provider(s) and key technical challenges.",
+      "Authored 79% of commits and owned payments, authentication, error monitoring (Sentry) and CI/CD (Docker, GitHub Actions, AWS).",
+      "Built one-time payments through a payment gateway end to end: order, payment widget, approval and refunds.",
+      "Paying users grew 6.4x and top-ups 16.7x; conversion rose from 28.96% to 30.55%.",
+      "Added payment logging that cut support investigation effort by about 90%.",
+      "TODO: team size.",
     ],
     links: [], // TODO: add live link if public
   },
   {
-    title: "Electron E-book Viewer",
-    summary: "A desktop e-book viewer built with Electron.",
-    stack: ["Electron", "TypeScript"], // TODO: confirm the actual stack
-    status: "Planning to release",
+    title: "Electron E-book Reader",
+    summary:
+      "A desktop e-book reader that I carried from design document to release.",
+    stack: ["Electron", "React", "TypeScript"],
     details: [
-      "TODO: what problem it solves and who it is for.",
-      "TODO: key features (e.g. rendering approach, offline reading, DRM).",
-      "TODO: release timeline or platforms.",
+      "The share of books opened within 7 days rose from 45.4% to 60.0%.",
     ],
     links: [], // TODO: add repo or demo link
   },
   {
     title: "Event Builder & Event Dashboard",
     summary:
-      "Event builder and event dashboard features inside the company's internal dashboard tool.",
-    stack: ["React", "TypeScript"], // TODO: confirm the actual stack
+      "An event dashboard and canvas-based page builder that let teams publish event pages without developers.",
+    stack: ["React", "Ant Design", "Amazon S3"],
     details: [
-      "TODO: who uses it (internal teams) and what it replaced.",
-      "TODO: what the builder lets non-dev teams do without engineers.",
-      "TODO: impact metric (e.g. time saved, events launched).",
+      "Supports about 30 pages a month with no developer involvement.",
+      "Cut the time per page from 2 hours to 5 minutes, roughly 690 hours a year.",
+      "A Google Chat bot cut request intake from 5 minutes to 30 seconds.",
     ],
     links: [], // internal tool, likely no public link
   },
@@ -115,7 +114,10 @@ export const experience: Job[] = [
     role: "Frontend Developer",
     period: "Aug 2023 – Present",
     highlights: [
-      "TODO: 2-3 achievements with numbers (e.g. Welaaa Story web, payments, event dashboard).",
+      "Worked on subscription billing for over 3 years: unified 5 billing states and added easy-pay methods, a second payment gateway, vouchers and Google multi-billing.",
+      "Shipped an under-14 consent flow (78.8% completion) and a duplicate-account notice (66.3% of users returned).",
+      "Introduced Playwright end-to-end tests and raised the TypeScript share of the codebase from 52.9% to 59.7%.",
+      "Improved SEO with server-side rendering, reaching about 720k search impressions.",
     ],
   },
   {
@@ -123,17 +125,21 @@ export const experience: Job[] = [
     note: "VGen Co., Ltd.",
     role: "Frontend Developer",
     period: "Oct 2021 – Jul 2023",
-    highlights: ["TODO: 2-3 achievements with numbers."],
+    highlights: [
+      "Built the frontend of OPEN, a power trading platform, with React, TypeScript, React Query and Redux Toolkit.",
+      "Developed data grids, charts and role-based views, and documented components in Storybook.",
+      "Authored about 29% of the frontend commits.",
+    ],
   },
 ];
 
 export const education = [
   {
     school: "Sookmyung Women's University",
-    detail: "B.A., LCB Hospitality Management",
+    detail: "B.A., LCB Hospitality Management, 2019",
   },
   {
-    school: "Frontend Bootcamp",
-    detail: "2021", // TODO: add bootcamp name
+    school: "Hi Media Academy",
+    detail: "Web Publisher & Frontend Program, 2021",
   },
 ];
