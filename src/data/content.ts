@@ -67,11 +67,10 @@ export const projects: Project[] = [
       "A consumer web app for the Welaaa audiobook and e-book platform. I led the frontend from the first commit to launch in 5 months.",
     stack: ["Next.js 16", "React 19", "TypeScript", "Docker", "GitHub Actions", "AWS", "Sentry"],
     details: [
+      "Team of 3 frontend developers (including me) and 3 backend developers.",
       "Authored 79% of commits and owned payments, authentication, error monitoring (Sentry) and CI/CD (Docker, GitHub Actions, AWS).",
       "Built one-time payments through a payment gateway end to end: order, payment widget, approval and refunds.",
-      "Paying users grew 6.4x and top-ups 16.7x; conversion rose from 28.96% to 30.55%.",
       "Added payment logging that cut support investigation effort by about 90%.",
-      "TODO: team size.",
     ],
     links: [], // TODO: add live link if public
   },
