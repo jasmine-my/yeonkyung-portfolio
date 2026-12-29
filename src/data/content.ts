@@ -70,6 +70,7 @@ export const projects: Project[] = [
       "Team of 3 frontend developers (including me) and 3 backend developers.",
       "Authored 79% of commits and owned payments, authentication, error monitoring (Sentry) and CI/CD (Docker, GitHub Actions, AWS).",
       "Built one-time payments through a payment gateway end to end: order, payment widget, approval and refunds.",
+      "Paying users grew 6.4x, and conversion improved by about 5% (relative).",
       "Added payment logging that cut support investigation effort by about 90%.",
     ],
     links: [], // TODO: add live link if public
@@ -80,7 +81,7 @@ export const projects: Project[] = [
       "A desktop e-book reader that I carried from design document to release.",
     stack: ["Electron", "React", "TypeScript"],
     details: [
-      "The share of books opened within 7 days rose from 45.4% to 60.0%.",
+      "The share of books opened within 7 days improved by about 32% (relative).",
     ],
     links: [], // TODO: add repo or demo link
   },
@@ -114,9 +115,9 @@ export const experience: Job[] = [
     period: "Aug 2023 – Present",
     highlights: [
       "Worked on subscription billing for over 3 years: unified 5 billing states and added easy-pay methods, a second payment gateway, vouchers and Google multi-billing.",
-      "Shipped an under-14 consent flow (78.8% completion) and a duplicate-account notice (66.3% of users returned).",
+      "Shipped an under-14 consent flow and a duplicate-account notice that helps returning users.",
       "Introduced Playwright end-to-end tests and raised the TypeScript share of the codebase from 52.9% to 59.7%.",
-      "Improved SEO with server-side rendering, reaching about 720k search impressions.",
+      "Improved SEO with server-side rendering, significantly increasing search impressions.",
     ],
   },
   {
